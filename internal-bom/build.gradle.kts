@@ -22,7 +22,7 @@ dependencies {
         api("com.zaxxer:HikariCP:7.1.0")
         api("ch.qos.logback:logback-classic:1.6.10")
         api("org.slf4j:slf4j-api:2.0.20")
-        api("com.h2database:h2:2.5.252")
+        api("com.h2database:h2:2.6.260")
         api("jakarta.annotation:jakarta.annotation-api:3.0.0")
         api("org.threeten:threeten-extra:1.11.0")
         api("io.netty:netty-all:4.2.22.Final")
